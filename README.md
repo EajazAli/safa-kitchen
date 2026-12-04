@@ -1,8 +1,8 @@
-# Safa's kitchen configurator
+# Safa's kitchen
 
-A 3D kitchen preview with a U-shape / L-shape switch and a colour selector.
+- `index.html`: 3D kitchen with a U/L layout switch and a colour selector
+- `drawings.html`: Stage 1 2D drawings (plans, elevations, cabinet schedule)
+- `colours.html`: colour options tried on the sink and stove wall elevations
+- `files/`: PDF drawings and AutoCAD DXF files
 
-To host it: in the repository go to Settings → Pages, set Source to "Deploy from a branch", choose the `main` branch and `/ (root)`, and click Save.
-The site appears at `https://<your-username>.github.io/safa-kitchen/` within a minute or two.
-
-The page loads three.js from cdn.jsdelivr.net, so it needs an internet connection.
+Hosted with GitHub Pages from the `main` branch, root folder.
