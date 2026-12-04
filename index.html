@@ -251,16 +251,16 @@ function build(opt){
    [mid-T/2-0.019,b-T-0.019].forEach(xx=>zplace(w,xx,xx+0.019,0.03,dd-0.01,y0+0.01,y1-T-0.005,'base',grp));
    place(w,a+0.06,b-0.06,0.3,0.31,y1-T-0.006,y1-T-0.002,MAT.led,grp,{cast:false});
    const sock=new THREE.MeshStandardMaterial({color:'#f2f2f0',roughness:.4}), L=b-a;
-   [0.17,0.44,0.72].forEach(fx=>place(w,a+fx*L,a+fx*L+0.14,0.01,0.018,1.11,1.18,sock,grp,{cast:false}));
+   [0.6,1.62].forEach(sx=>place(w,a+sx-0.14,a+sx,0.01,0.018,1.22,1.29,sock,grp,{cast:false}));
    const ap=(x0,x1,d0,d1,y0b,y1b,m)=>place(w,a+x0,a+x1,d0,d1,y0b,y1b,m,grp);
    const blk=new THREE.MeshStandardMaterial({color:'#1c1d1f',roughness:.35,metalness:.2});
    const cream=new THREE.MeshStandardMaterial({color:'#e9e2d3',roughness:.35});
-   let o=0.06*L; ap(o,o+0.3,0.04,0.36,0.9,1.30,blk);ap(o+0.03,o+0.27,0.36,0.37,1.12,1.26,MAT.steel);ap(o+0.08,o+0.22,0.2,0.34,0.9,0.93,MAT.steel);
-   o=0.22*L; ap(o,o+0.28,0.12,0.30,0.9,1.10,cream);ap(o+0.06,o+0.22,0.17,0.25,1.10,1.102,MAT.iron);
-   const kt=new THREE.Mesh(new THREE.CylinderGeometry(0.075,0.09,0.24,24),MAT.steel); const ktx=a+0.37*L+0.1;
+   // bay 1: microwave + kettle · bay 2: coffee machine + toaster
+   ap(0.06,0.54,0.03,0.37,0.9,1.18,blk);ap(0.09,0.40,0.37,0.372,0.94,1.14,new THREE.MeshStandardMaterial({color:'#0e0f11',roughness:.05,metalness:.3}));ap(0.43,0.51,0.37,0.373,0.96,1.12,MAT.dsteel);
+   const kt=new THREE.Mesh(new THREE.CylinderGeometry(0.075,0.09,0.24,24),MAT.steel); const ktx=a+0.68;
    if(w==='D')kt.position.set(RW-0.2,1.02,ktx); else if(w==='C')kt.position.set(ktx,1.02,RD-0.2); else kt.position.set(ktx,1.02,0.2); kt.castShadow=true;grp.add(kt);
-   o=0.58*L; ap(o,o+0.28,0.07,0.37,0.9,1.23,blk);ap(o+0.04,o+0.24,0.37,0.375,1.0,1.08,MAT.dsteel);
-   o=0.76*L; ap(o,o+0.48,0.03,0.37,0.9,1.18,blk);ap(o+0.03,o+0.34,0.37,0.372,0.94,1.14,new THREE.MeshStandardMaterial({color:'#0e0f11',roughness:.05,metalness:.3}));ap(o+0.37,o+0.45,0.37,0.373,0.96,1.12,MAT.dsteel);
+   ap(0.92,1.22,0.04,0.36,0.9,1.30,blk);ap(0.95,1.19,0.36,0.37,1.12,1.26,MAT.steel);ap(1.0,1.14,0.2,0.34,0.9,0.93,MAT.steel);
+   ap(1.30,1.58,0.12,0.30,0.9,1.10,cream);ap(1.36,1.52,0.17,0.25,1.10,1.102,MAT.iron);
    return}
   if(i.kind==='wpanel'){zplace(w,a,b,0,0.62,0,0.86,'wt',grp);return}
   if(i.kind==='stool'){
