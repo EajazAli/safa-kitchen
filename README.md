@@ -1,8 +1,8 @@
-# Safa's kitchen
+# Safa's kitchen — Option 3
 
-- `index.html`: 3D kitchen with a U/L layout switch and a colour selector
-- `drawings.html`: Stage 1 2D drawings (plans, elevations, cabinet schedule)
-- `colours.html`: colour options tried on the sink and stove wall elevations
-- `files/`: PDF drawings (all 3 options) and AutoCAD DXF files
+- `index.html`: 3D kitchen (Option 3: L + breakfast bar) with a colour selector
+- `drawings.html`: 2D drawings (plan, elevations, cabinet schedule)
+- `colours.html`: colour options tried on the sink, stove and door wall elevations
+- `files/`: PDF drawings and the AutoCAD DXF for Option 3
 
 Hosted with GitHub Pages from the `main` branch, root folder.
